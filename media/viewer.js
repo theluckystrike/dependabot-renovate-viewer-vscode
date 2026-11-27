@@ -55,10 +55,10 @@
           ${errChip}${warnChip}
         </div>
         <div class="toolbar">
-          <input id="q" type="search" placeholder="Filter by ecosystem, schedule, rule, automerge..." />
+          <input id="q" type="search" placeholder="Filter by package manager, schedule, rule, automerge..." />
           <select id="kindFilter">
             <option value="">All entries</option>
-            <option value="schedule">Ecosystem Schedules</option>
+            <option value="schedule">Manager Schedules</option>
             <option value="risk">Automerge & Registries</option>
             <option value="rule">Package Rules</option>
             <option value="findings">With Findings</option>
@@ -78,7 +78,7 @@
       </div>
       <div class="main">
         <div id="leftPane" class="tablewrap"></div>
-        <div id="detail" class="detail"><p class="muted">Select an ecosystem update or package rule to inspect its schedule and risk findings.</p></div>
+        <div id="detail" class="detail"><p class="muted">Select a package manager update or rule to inspect its schedule and risk findings.</p></div>
       </div>
       <div class="pager">
         <button id="prev" type="button">Prev</button>
@@ -144,7 +144,7 @@
         <td>${esc(it.limits)}</td>
       </tr>`).join('');
       left.innerHTML = `<table id="grid">
-        <thead><tr><th class="num">Line</th><th>Ecosystem / Scope</th><th>Directory</th><th>Schedule</th><th>PR Limits</th></tr></thead>
+        <thead><tr><th class="num">Line</th><th>Manager / Scope</th><th>Directory</th><th>Schedule</th><th>PR Limits</th></tr></thead>
         <tbody>${rows || '<tr><td colspan="5" class="muted">No update schedules configured.</td></tr>'}</tbody>
       </table>`;
       return;

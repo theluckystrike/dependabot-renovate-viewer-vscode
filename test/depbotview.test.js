@@ -94,7 +94,7 @@ describe('Dependabot & Renovate config parser', () => {
     assert.ok(audit.includes('# Dependabot & Renovate Schedule & Automerge Risk Audit'));
 
     const diff = buildDiffMarkdown('dependabot.yml', p1, 'renovate.json', p2);
-    assert.ok(diff.includes('Added Rules & Ecosystems'));
+    assert.ok(diff.includes('Added Rules & Managers'));
 
     const csv = buildInventoryCsv(p1);
     assert.ok(csv.startsWith('line,format,category,scope,name,value,security,risk,errors,warnings'));

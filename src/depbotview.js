@@ -617,22 +617,22 @@ function buildDiffMarkdown(leftName, leftParsed, rightName, rightParsed) {
   ];
 
   if (changed.length) {
-    out.push('## Changed Rules & Ecosystems', '', '| Entry | Baseline | Target |', '| :--- | :--- | :--- |');
+    out.push('## Changed Rules & Managers', '', '| Entry | Baseline | Target |', '| :--- | :--- | :--- |');
     for (const c of changed) out.push(`| \`${c.key}\` | \`${c.left}\` | \`${c.right}\` |`);
     out.push('');
   }
   if (added.length) {
-    out.push('## Added Rules & Ecosystems', '', '| Entry | Value |', '| :--- | :--- |');
+    out.push('## Added Rules & Managers', '', '| Entry | Value |', '| :--- | :--- |');
     for (const a of added) out.push(`| \`${a.key}\` | \`${a.right}\` |`);
     out.push('');
   }
   if (removed.length) {
-    out.push('## Removed Rules & Ecosystems', '', '| Entry | Previous Value |', '| :--- | :--- |');
+    out.push('## Removed Rules & Managers', '', '| Entry | Previous Value |', '| :--- | :--- |');
     for (const r of removed) out.push(`| \`${r.key}\` | \`${r.left}\` |`);
     out.push('');
   }
   if (!changed.length && !added.length && !removed.length) {
-    out.push('No ecosystem, schedule or rule differences found.');
+    out.push('No manager, schedule or rule differences found.');
   }
   return out.join('\n');
 }

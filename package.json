@@ -1,0 +1,323 @@
+{
+  "name": "zovo-dependabot-renovate-viewer",
+  "displayName": "Dependabot & Renovate Viewer",
+  "description": "Inspect .github/dependabot.yml, renovate.json and renovate.json5 offline in VS Code: package-ecosystem schedule matrix, automerge and major-bump risk audit, and group/ignore rules table.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/dependabot-renovate-viewer-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/dependabot-renovate-viewer-vscode/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/dependabot-renovate-viewer-vscode#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "dependabot",
+    "renovate",
+    "renovate-json",
+    "dependabot-yml",
+    "dependencies",
+    "devops",
+    "security",
+    "viewer"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-depbotview.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-depbotview.viewer",
+        "displayName": "Dependabot & Renovate Viewer",
+        "selector": [
+          {
+            "filenamePattern": "dependabot.yml"
+          },
+          {
+            "filenamePattern": "dependabot.yaml"
+          },
+          {
+            "filenamePattern": "renovate.json"
+          },
+          {
+            "filenamePattern": "renovate.json5"
+          },
+          {
+            "filenamePattern": ".renovaterc.json"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoDepbotview.openWith",
+        "title": "Open in Dependabot & Renovate Viewer",
+        "category": "Dependabot & Renovate Viewer",
+        "icon": "$(package)"
+      },
+      {
+        "command": "zovoDepbotview.openSample",
+        "title": "Open the Sample Dependabot Config",
+        "category": "Dependabot & Renovate Viewer"
+      },
+      {
+        "command": "zovoDepbotview.openWalkthrough",
+        "title": "Get Started",
+        "category": "Dependabot & Renovate Viewer"
+      },
+      {
+        "command": "zovoDepbotview.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Dependabot & Renovate Viewer"
+      },
+      {
+        "command": "zovoDepbotview.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Dependabot & Renovate Viewer"
+      },
+      {
+        "command": "zovoDepbotview.auditDepbotConfig",
+        "title": "Audit Dependabot & Renovate risks (Pro, 1 free try)",
+        "category": "Dependabot & Renovate Viewer"
+      },
+      {
+        "command": "zovoDepbotview.diffDepbotConfigs",
+        "title": "Compare two Dependabot or Renovate configs (Pro, 1 free try)",
+        "category": "Dependabot & Renovate Viewer"
+      },
+      {
+        "command": "zovoDepbotview.exportDepbotInventory",
+        "title": "Export dependency automation inventory (Pro, 1 free try)",
+        "category": "Dependabot & Renovate Viewer"
+      },
+      {
+        "command": "zovoDepbotview.zovoPro.auditDepbotConfig",
+        "title": "Zovo Pro: Audit Dependabot & Renovate risks"
+      },
+      {
+        "command": "zovoDepbotview.zovoPro.diffDepbotConfigs",
+        "title": "Zovo Pro: Compare two Dependabot or Renovate configs"
+      },
+      {
+        "command": "zovoDepbotview.zovoPro.exportDepbotInventory",
+        "title": "Zovo Pro: Export dependency automation inventory"
+      },
+      {
+        "command": "zovoDepbotview.zovoTitle.auditDepbotConfig",
+        "title": "Zovo Pro: Audit Dependabot & Renovate risks"
+      },
+      {
+        "command": "zovoDepbotview.zovoTitle.diffDepbotConfigs",
+        "title": "Zovo Pro: Compare two Dependabot or Renovate configs"
+      },
+      {
+        "command": "zovoDepbotview.zovoTitle.exportDepbotInventory",
+        "title": "Zovo Pro: Export dependency automation inventory"
+      },
+      {
+        "command": "zovoDepbotview.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDepbotview.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDepbotview.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDepbotview.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDepbotview.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDepbotview.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoDepbotview.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoDepbotview.zovoTitle.auditDepbotConfig",
+          "when": "activeCustomEditorId == 'zovo-depbotview.viewer' && config.zovoDepbotview.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoDepbotview.zovoTitle.diffDepbotConfigs",
+          "when": "activeCustomEditorId == 'zovo-depbotview.viewer' && config.zovoDepbotview.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoDepbotview.zovoTitle.exportDepbotInventory",
+          "when": "activeCustomEditorId == 'zovo-depbotview.viewer' && config.zovoDepbotview.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoDepbotview.openWith",
+          "when": "resourceFilename =~ /^(dependabot\\.ya?ml|renovate\\.json5?|\\.renovaterc\\.json)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoDepbotview.zovoPro.auditDepbotConfig",
+          "when": "resourceFilename =~ /^(dependabot\\.ya?ml|renovate\\.json5?|\\.renovaterc\\.json)$/i && !explorerResourceIsFolder && config.zovoDepbotview.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoDepbotview.zovoPro.diffDepbotConfigs",
+          "when": "resourceFilename =~ /^(dependabot\\.ya?ml|renovate\\.json5?|\\.renovaterc\\.json)$/i && !explorerResourceIsFolder && config.zovoDepbotview.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoDepbotview.zovoPro.exportDepbotInventory",
+          "when": "resourceFilename =~ /^(dependabot\\.ya?ml|renovate\\.json5?|\\.renovaterc\\.json)$/i && !explorerResourceIsFolder && config.zovoDepbotview.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "zovoDepbotview.auditDepbotConfig",
+          "when": "config.zovoDepbotview.showProTools"
+        },
+        {
+          "command": "zovoDepbotview.diffDepbotConfigs",
+          "when": "config.zovoDepbotview.showProTools"
+        },
+        {
+          "command": "zovoDepbotview.exportDepbotInventory",
+          "when": "config.zovoDepbotview.showProTools"
+        },
+        {
+          "command": "zovoDepbotview.zovoPro.auditDepbotConfig",
+          "when": "false"
+        },
+        {
+          "command": "zovoDepbotview.zovoPro.diffDepbotConfigs",
+          "when": "false"
+        },
+        {
+          "command": "zovoDepbotview.zovoPro.exportDepbotInventory",
+          "when": "false"
+        },
+        {
+          "command": "zovoDepbotview.zovoTitle.auditDepbotConfig",
+          "when": "false"
+        },
+        {
+          "command": "zovoDepbotview.zovoTitle.diffDepbotConfigs",
+          "when": "false"
+        },
+        {
+          "command": "zovoDepbotview.zovoTitle.exportDepbotInventory",
+          "when": "false"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Dependabot & Renovate Viewer",
+      "properties": {
+        "zovoDepbotview.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Dependabot and Renovate config files up to this size open in Dependabot & Renovate Viewer."
+        },
+        "zovoDepbotview.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed update schedules, package rules and findings shown on one page."
+        },
+        "zovoDepbotview.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (risk audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoDepbotview.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 dependency configs open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoDepbotview.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.depbotview.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoDepbotview.start",
+        "title": "Get started with Dependabot & Renovate Viewer",
+        "description": "Inspect .github/dependabot.yml, renovate.json and renovate.json5 offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Dependabot or Renovate config",
+            "description": "Click any dependabot.yml, renovate.json or renovate.json5 file in the Explorer, or run Open in Dependabot & Renovate Viewer.\n[Open the sample Dependabot config](command:zovoDepbotview.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A dependabot.yml file open in the viewer showing the package-ecosystem schedule matrix, automerge risk audit, group and ignore rules, and static findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoDepbotview.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "zovo-dependabot-renovate-viewer",
   "displayName": "Dependabot & Renovate Viewer",
-  "description": "Inspect .github/dependabot.yml, renovate.json and renovate.json5 offline in VS Code: package-ecosystem schedule matrix, automerge and major-bump risk audit, and group/ignore rules table.",
+  "description": "Inspect .github/dependabot.yml, renovate.json and renovate.json5 offline in VS Code: package manager schedule matrix, automerge and major-bump risk audit, and group/ignore rules table.",
   "version": "0.1.0",
   "publisher": "zovo",
   "license": "MIT",
@@ -303,7 +303,7 @@
             "description": "Click any dependabot.yml, renovate.json or renovate.json5 file in the Explorer, or run Open in Dependabot & Renovate Viewer.\n[Open the sample Dependabot config](command:zovoDepbotview.openSample)",
             "media": {
               "image": "images/screenshot.png",
-              "altText": "A dependabot.yml file open in the viewer showing the package-ecosystem schedule matrix, automerge risk audit, group and ignore rules, and static findings."
+              "altText": "A dependabot.yml file open in the viewer showing the package manager schedule matrix, automerge risk audit, group and ignore rules, and static findings."
             },
             "completionEvents": [
               "onCommand:zovoDepbotview.openSample"

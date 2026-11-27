@@ -14,11 +14,11 @@ const FEATURES = {
   },
   diffDepbotConfigs: {
     title: 'Compare two Dependabot or Renovate configs',
-    detail: 'Compares two Dependabot or Renovate config files in Markdown across added, removed and changed ecosystems, schedules, automerge rules and findings.',
+    detail: 'Compares two Dependabot or Renovate config files in Markdown across added, removed and changed managers, schedules, automerge rules and findings.',
   },
   exportDepbotInventory: {
     title: 'Export dependency automation inventory',
-    detail: 'Writes Markdown and CSV ecosystem schedule, automerge risk and group/ignore rules inventory locally. Never overwrites an existing file.',
+    detail: 'Writes Markdown and CSV manager schedule, automerge risk and group/ignore rules inventory locally. Never overwrites an existing file.',
   },
 };
 const TOOLS = Object.values(FEATURES).map((f) => f.title);
